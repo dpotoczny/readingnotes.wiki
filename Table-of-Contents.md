@@ -1,2 +1,0 @@
-# I. Assignment 1
-
